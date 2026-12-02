@@ -1,0 +1,10 @@
+{
+  "minVersion": "0.8.4",
+  "required": true,
+  "package": "me.prum.no_liquid_nether.neoforge.mixin",
+  "compatibilityLevel": "${java}",
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

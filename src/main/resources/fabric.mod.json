@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "Configurable Nether restrictions for potions, snow, ice, water buckets, and cauldrons.",
+  "authors": [
+    "IxPrumxI"
+  ],
+  "contact": {
+    "homepage": "https://stonecutter.kikugie.dev/",
+    "sources": "https://codeberg.org/stonecutter/template-fabric"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "assets/${id}/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.prum.no_liquid_nether.fabric.NoLiquidsNetherFabric"
+    ]
+  },
+  "mixins": [
+    "no-liquid-nether.mixins.json",
+    "no-liquid-nether.fabric.mixins.json"
+  ],
+  "accessWidener": "no-liquid-nether.ct",
+  "depends": {
+    "fabricloader": ">=0.17",
+    "minecraft": "${minecraft}"
+  }
+}

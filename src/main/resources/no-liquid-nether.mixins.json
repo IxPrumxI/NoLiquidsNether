@@ -1,0 +1,16 @@
+{
+  "minVersion": "0.8.4",
+  "required": true,
+  "package": "me.prum.no_liquid_nether.common.mixin",
+  "compatibilityLevel": "${java}",
+  "mixins": [
+    "BucketItemMixin",
+    "EntityMixin",
+    "InventoryMixin",
+    "LevelMixin",
+    "MobBucketItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

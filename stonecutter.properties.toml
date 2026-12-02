@@ -1,0 +1,220 @@
+# See https://stonecutter.kikugie.dev/wiki/v2/reference/gradle-api/structured-properties
+mod.id = "no-liquid-nether"
+mod.neoforge_id = "no_liquid_nether"
+mod.forge_id = "no_liquid_nether"
+mod.name = "No Liquids Nether"
+mod.group = "me.prum.no_liquid_nether"
+mod.version = "1.0.0"
+
+publish.status = "stable"
+publish.dry_run = false
+publish.modrinth = true
+publish.modrinth_id = "RuSfg2TG"
+publish.github = true
+
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.19.7"
+deps.mixin = "0.8.5"
+deps.mixinextras = "0.5.5"
+deps.configurate = "4.2.0-yamlbranch-5"
+
+["26.4"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["26.4"]
+
+[fabric."26.4"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "*"
+
+["26.3"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["26.3"]
+
+[fabric."26.3"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "26.3"
+
+[neoforge."26.3"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[26.3]"
+deps.neo_loader = "26.3.0.118"
+
+["26.2"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["26.2"]
+
+[fabric."26.2"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "26.2"
+
+[neoforge."26.2"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[26.2]"
+deps.neo_loader = "26.2.0.95"
+
+["26.1.2"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["26.1", "26.1.1", "26.1.2"]
+
+[fabric."26.1.2"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = ">=26.1 <=26.1.2"
+
+[neoforge."26.1.2"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[26.1,26.1.2]"
+deps.neo_loader = "26.1.2.130"
+
+["1.21.11"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.21.11"]
+
+[fabric."1.21.11"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.21.11"
+
+[neoforge."1.21.11"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.21.11]"
+deps.neo_loader = "21.11.48"
+
+["1.21.9"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.21.9"]
+
+[fabric."1.21.9"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.21.9"
+
+[neoforge."1.21.9"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.21.9]"
+deps.neo_loader = "21.9.16-beta"
+
+["1.21.6"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.21.6"]
+
+[fabric."1.21.6"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.21.6"
+
+["1.21.4"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.21.4"]
+
+[fabric."1.21.4"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.21.4"
+
+[neoforge."1.21.4"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.21.4]"
+deps.neo_loader = "21.4.161"
+
+["1.21.1"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.21.1"]
+
+[fabric."1.21.1"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.21.1"
+
+[neoforge."1.21.1"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.21.1]"
+deps.neo_loader = "21.1.268"
+
+["1.20.6"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.20.6"]
+
+[fabric."1.20.6"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.20.6"
+
+[neoforge."1.20.6"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.20.6]"
+deps.neo_loader = "20.6.144"
+
+["1.20.4"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.20.4"]
+
+[fabric."1.20.4"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.20.4"
+
+[neoforge."1.20.4"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.20.4]"
+deps.neo_loader = "20.4.253"
+
+["1.20.1"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.20.1"]
+
+[fabric."1.20.1"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.20.1"
+
+[forge."1.20.1"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.20.1]"
+deps.forge_loader = "1.20.1-47.4.29"
+
+["1.20"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.20"]
+
+[fabric."1.20"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.20"
+
+["1.19.4"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.19.4"]
+
+[fabric."1.19.4"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.19.4"
+
+[forge."1.19.4"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.19.4]"
+deps.forge_loader = "1.19.4-45.4.5"
+
+["1.19.2"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.19.2"]
+
+[fabric."1.19.2"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.19.2"
+
+[forge."1.19.2"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.19.2]"
+deps.forge_loader = "1.19.2-43.5.2"
+
+["1.18.2"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.18.2"]
+
+[fabric."1.18.2"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.18.2"
+
+[forge."1.18.2"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "[1.18.2]"
+deps.forge_loader = "1.18.2-40.3.12"
+
+["1.17.1"]
+# List of releases to be marked compatible on Modrinth/Curseforge
+mod.mc_releases = ["1.17.1"]
+
+[fabric."1.17.1"]
+# Mod compatibility range in fabric.mod.json/neoforge.mods.toml
+mod.mc_compat = "1.17.1"

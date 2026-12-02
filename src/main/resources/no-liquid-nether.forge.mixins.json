@@ -1,0 +1,12 @@
+{
+  "minVersion": "0.8.4",
+  "required": true,
+  "package": "me.prum.no_liquid_nether.forge.mixin",
+  "compatibilityLevel": "${java}",
+  "mixins": [
+    "BucketItemUseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

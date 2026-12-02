@@ -1,0 +1,22 @@
+license = "GPL-3.0-only"
+
+modLoader = "javafml"
+loaderVersion = "[1,)"
+
+[[mods]]
+modId = "${id}"
+displayName = "${name}"
+version = "${version}"
+authors = "IxPrumxI"
+description = "Configurable Nether restrictions for potions, snow, ice, water buckets, and cauldrons."
+
+#logoFile = "assets/${id}/icon.png"
+#displayURL = "..."
+#issueTrackerUrl = "..."
+
+[[dependencies.${id}]]
+modId = "minecraft"
+mandatory = true
+versionRange = "${minecraft}"
+ordering = "NONE"
+side = "BOTH"

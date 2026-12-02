@@ -1,0 +1,37 @@
+name: Build snapshot
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-provider: enhanced
+
+      - name: Build all versions and loaders
+        run: ./gradlew build
+
+      - name: Upload snapshot jars
+        uses: actions/upload-artifact@v4
+        with:
+          name: no-liquid-nether-snapshot-${{ github.sha }}
+          path: versions/**/build/libs/*.jar
+          if-no-files-found: error
